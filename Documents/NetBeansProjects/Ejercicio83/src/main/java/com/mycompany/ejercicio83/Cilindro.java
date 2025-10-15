@@ -26,4 +26,3 @@ public class Cilindro extends FiguraGeométrica {
         return áreaLadoA + áreaLadoB;
     }
 }
-
